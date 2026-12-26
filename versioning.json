@@ -2,101 +2,79 @@
   "versions": [
     {
       "version": "0.5.0",
-      "commit": "a3c1fcc",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.4.4",
-      "commit": "61fac82",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.4.3",
-      "commit": "1e06a12",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.4.2",
-      "commit": "98ec844",
       "engines": {
         "extensionApi": "^2.2.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.4.1",
-      "commit": "a11a6c6",
       "engines": {
         "extensionApi": "^2.0.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.4.0",
-      "commit": "583b6a3",
       "engines": {
         "extensionApi": "^2.0.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.3.1",
-      "commit": "ad45f77",
       "engines": {
         "extensionApi": "^2.0.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.3.0",
-      "commit": "5f0ba6b",
       "engines": {
         "extensionApi": "^1.0.0"
       },
-      "stage": "public",
       "platforms": ["win32", "linux", "darwin"]
     },
     {
       "version": "0.2.3",
-      "commit": "a7ab42e",
       "engines": {
         "extensionApi": "^1.0.0"
       },
-      "stage": "public",
       "platforms": ["win32"]
     },
     {
       "version": "0.2.2",
-      "commit": "21bfb11",
       "engines": {
         "extensionApi": "^1.0.0"
       },
-      "stage": "public",
       "platforms": ["win32"]
     },
     {
       "version": "0.2.0",
-      "commit": "9e12fda",
       "engines": {
         "extensionApi": "^1.0.0"
       },
-      "stage": "public",
       "platforms": ["win32"]
     }
   ],
